@@ -10,7 +10,6 @@
 - optimization
 - HMR (Hot Module Replacement)
 - [High CPU](https://github.com/webpack/webpack/issues/1706#issuecomment-280060069)
-  - 
 
 # Frontend
 ## Javascript
