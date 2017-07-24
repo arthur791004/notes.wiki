@@ -49,7 +49,7 @@
   - [styled-components v2](https://github.com/styled-components/styled-components)
 - API
   - axios
-  - Rx.ajax
+  - Observable.ajax
   - request
   - fetch
   - superagent
