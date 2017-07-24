@@ -3,7 +3,7 @@
 | react |  |
 | redux |  |
 | redux-observable |   |
-| reselect | reselect memoizes ("caches") previous state trees and calculations based on said tree. This means repeated changes and calculations are fast and efficient, providing us with a performance boost over standard `mapStateToProps` implementations. |
+| [reselect](https://github.com/arthur791004/notes/wiki/reselect) | reselect memoizes ("caches") previous state trees and calculations based on said tree. This means repeated changes and calculations are fast and efficient, providing us with a performance boost over standard `mapStateToProps` implementations. |
 | styled-components v2 | a CSS-in-JS framework |
 | redux-immutable | transform store to `immutable.js` |
 | react-helmet | dynamic header |
