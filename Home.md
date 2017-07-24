@@ -10,5 +10,5 @@
   - [Docker](https://github.com/arthur791004/notes/wiki/Docker)
   - [CI/CD](https://github.com/arthur791004/notes/wiki/CI-CD)
   - [Deploy](https://github.com/arthur791004/notes/wiki/Deploy)
-- [File Structure](https://github.com/arthur791004/notes/wiki/FileStructure)
+- [File Structure](https://github.com/arthur791004/notes/wiki/File-Structure)
 - [Reference](https://github.com/arthur791004/notes/wiki/Reference)
