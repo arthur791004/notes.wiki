@@ -1,1 +1,1 @@
-Welcome to the notes wiki!
+[Technique Stack](https://github.com/arthur791004/notes/wiki/Technique-Stack)
