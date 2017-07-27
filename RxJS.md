@@ -1,0 +1,52 @@
+# Basic
+## Marble Diagrams
+
+# Oprerators
+## take, first, takeUntil, concatAll
+- take: 取前 N 個元素就結束
+- first: 同 take(1)
+- takeUntil: 在某件事發生時結束
+- concatAll: 把所有元素 concat 在一起，**按照 observable 的順序**
+
+## skip, takeLast, last, concat, startWith, merge
+- skip: 略過前 N 個元素
+- takeLast: 取最後 N 個元素
+- last: 同 takeLast(1)
+- concat: 把多個 observable 合併成一個，**按照 observable 的順序**
+- startWith: 在 observable 的一開始塞要發送的元素
+- merge: 跟 `concat` 一樣都是用來合併 observable，**按照時間的順序**
+
+## combineLatest, withLatestFrom, zip
+## scan, buffer
+## delay, delayWhen
+## throttle, debounce
+## distinct, distinctUntilChanged
+## catch, retry, retryWhen, repeat
+## switch, mergeAll, concatAll (皆可把 **二維轉成一維**)
+- switch: 永遠只處理最新的 observable!
+- mergeAll: 跟 `concatAll` 一樣都是用來合併 observable，**按照時間的順序**
+- concatAll: 把所有元素 concat 在一起，**按照 observable 的順序**
+ 
+## switchMap, mergeMap, concatMap
+- switchMap: map + switch `source.map().switch() ---> source.switchMap()`
+- mergeMap: map + mergeAll `source.map().mergeAll() ---> source.mergeMap()`
+- concatMap: map + concatAll `source.map().concatAll() ---> source.concatMap()`
+
+## window, windowToggle
+
+# Subject
+## Subject
+## BehaviorSubject
+## ReplaySubject
+## operators: multicast, refCount, publish, share
+
+# Scheduler
+
+# Comparison
+- switchMap, mergeMap, concatMap
+  - concatMap 用在可以確定內部的 observable 結束時間比外部 observable 發送時間來快的情境，並且不希望有任何並行處理行為，適合少數要一次一次完成到底的的 UI 動畫或特別的 HTTP request 行為。
+  - switchMap 用在只要最後一次行為的結果，適合絕大多數的使用情境。
+  - mergeMap 用在並行處理多個 observable，適合需要並行處理的行為，像是多個 I/O 的並行處理。
+
+# Reference
+- [30 天精通 RxJS](http://ithelp.ithome.com.tw/articles/10186103)
