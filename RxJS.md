@@ -19,6 +19,9 @@
 ## combineLatest, withLatestFrom, zip
 ## scan, buffer
 ## delay, delayWhen
+- delay: 延遲 observable 一開始發送元素的時間點
+- delayWhen: 跟 delay 很像，最大的差別是 delayWhen 可以影響每個元素，而且需要傳一個 callback 並回傳一個 observable
+
 ## throttle, debounce
 ## distinct, distinctUntilChanged
 ## catch, retry, retryWhen, repeat
