@@ -1,3 +1,9 @@
+- Motto
+  - 解決問題
+    1. 你要解決什麼問題？
+    2. 你用什麼方法解決？
+    3. 這個方法有什麼優缺點？
+    4. 有沒有什麼其他的方法？
 - [Technique Stack](https://github.com/arthur791004/notes/wiki/Technique-Stack)
   - [Webpack 3](https://github.com/arthur791004/notes/wiki/Webpack)
   - [Javascript](https://github.com/arthur791004/notes/wiki/Javascript)
