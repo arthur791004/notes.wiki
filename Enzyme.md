@@ -1,7 +1,7 @@
-# Basic
-
-## [Shallow Rendering](http://airbnb.io/enzyme/docs/api/shallow.html)
+# [Shallow Rendering](http://airbnb.io/enzyme/docs/api/shallow.html)
 - When
+  - useful to constrain yourself to testing a component as a unit
+  - ensure that your tests aren't indirectly asserting on behavior of child components
 - Usage
   ```
   import { shallow } from 'enzyme';
@@ -25,8 +25,9 @@
   - setState
   - setProps
   - setContext
+  - ...
 
-## [Full Rendering](http://airbnb.io/enzyme/docs/api/mount.html)
+# [Full Rendering](http://airbnb.io/enzyme/docs/api/mount.html)
 - When
   - you have components that may interact with DOM APIs
   - may require the full lifecycle in order to fully test the component (i.e., componentDidMount etc.)
@@ -47,7 +48,7 @@
 - API
   - ...
 
-## [Static Rendering](http://airbnb.io/enzyme/docs/api/render.html)
+# [Static Rendering](http://airbnb.io/enzyme/docs/api/render.html)
 - When
   - render react components to static HTML and analyze the resulting HTML structure
 - Usage
@@ -66,7 +67,7 @@
 - API
   - ...
 
-## [Selectors](http://airbnb.io/enzyme/docs/api/selector.html)
+# [Selectors](http://airbnb.io/enzyme/docs/api/selector.html)
 - Selectors
   - class syntax (.foo, .foo-bar, etc.)
   - tag syntax (input, div, span, etc.)
