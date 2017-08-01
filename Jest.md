@@ -173,3 +173,4 @@
 - [Jest](https://facebook.github.io/jest/)
 - [Expect](https://facebook.github.io/jest/docs/expect.html)
 - [Troubleshooting](https://facebook.github.io/jest/docs/en/troubleshooting.html#content)
+- [Redux](http://redux.js.org/docs/recipes/WritingTests.html)
