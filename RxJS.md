@@ -22,7 +22,17 @@
 - delay: 延遲 observable 一開始發送元素的時間點
 - delayWhen: 跟 delay 很像，最大的差別是 delayWhen 可以影響每個元素，而且需要傳一個 callback 並回傳一個 observable
 
-## throttle, debounce
+## throttle, debounce --- 降低事件的觸發頻率
+- throttle
+  - 會先開放送出元素，等到有元素被送出就會沈默一段時間，等到時間過了又會開放發送元素
+  - 比較像是控制行為的最高頻率，也就是說如果我們設定 1000 毫秒，那該事件頻率的最大值就是每秒觸發一次不會再更快
+- debounce
+  - 每次收到元素，他會先把元素 cache 住並等待一段時間，如果這段時間內已經沒有收到任何元素，則把元素送出
+  - 如果這段時間內又收到新的元素，則會把原本 cache 住的元素釋放掉並重新計時，不斷反覆
+  - 比較像是必須等待的時間，要等到一定的時間過了才會收到元素。
+- throttleTime, debounceTime
+  - input: ms
+
 ## distinct, distinctUntilChanged
 ## catch, retry, retryWhen, repeat
 ## switch, mergeAll, concatAll (皆可把 **二維轉成一維**)
