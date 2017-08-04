@@ -1,6 +1,9 @@
 # Why
-- 官方的 TestUtils 非常之難用，封裝了該套件，並擁有類似 jQuery 的 selector API，方便撰寫測試
-- Relation Tools
+- 官方的 TestUtils 非常之難用，封裝了該套件
+- 擁有類似 jQuery 的 selector API，方便撰寫測試
+- 提供 `simulate` 函數來模擬事件的觸發
+- 提供接口讓我們*獲取和操作 component 的 state 和 props*
+- `enzyme-to-json` 可在生成 snapshot 時使用 `toJson` 進行格式化，方便閱讀
 
 # Basic
 ## Shallow
@@ -115,3 +118,4 @@
 # Reference
 - [Enzyme](http://airbnb.io/enzyme/docs/guides.html)
 - [使用 Jest 進行 Front-End Unit Test](https://speakerdeck.com/patw0929/shi-yong-jest-jin-xing-front-end-unit-test)
+- [使用jest+enzyme进行react项目测试 - 介绍篇](http://echizen.github.io/tech/2017/02-12-jest-enzyme-intro)
