@@ -1,3 +1,23 @@
+# Why
+- 官方的 TestUtils 非常之難用，封裝了該套件，並擁有類似 jQuery 的 selector API，方便撰寫測試
+- Relation Tools
+
+# Basic
+## Shallow
+- 封裝官方的 shallow rendering
+- 指渲染第一層，不渲染子元件
+- 速度快
+- 不管 child component 的行為，*測試重點只是 component 本身*
+## Mount
+- Full rendering
+- 真實的 DOM 節點
+- 想要*測試與 DOM 的互動與後續產生的變化* (如 click 後刪除一個 list 的項目)
+- 想要*測試完整的生命週期*
+## Render
+- 類似 shallow，但使用 Cheerio 的 HTML Parser
+- 不只渲染一層
+- API 與 shallow 基本一致
+
 # [Shallow Rendering](http://airbnb.io/enzyme/docs/api/shallow.html)
 - When
   - useful to constrain yourself to testing a component as a unit
@@ -94,3 +114,4 @@
 
 # Reference
 - [Enzyme](http://airbnb.io/enzyme/docs/guides.html)
+- [使用 Jest 進行 Front-End Unit Test](https://speakerdeck.com/patw0929/shi-yong-jest-jin-xing-front-end-unit-test)
