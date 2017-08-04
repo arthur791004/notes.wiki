@@ -7,3 +7,7 @@ https://github.com/reactjs/reselect
 # Document
 
 # Usage
+
+# Reference
+- [React, Reselect and Redux](https://medium.com/@parkerdan/react-reselect-and-redux-b34017f8194c)
+- [计算衍生数据](http://cn.redux.js.org/docs/recipes/ComputingDerivedData.html)
