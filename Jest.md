@@ -145,20 +145,39 @@
 ## Testing Other Frameworks
 ## Troubleshooting
 
-# Services
+# 各部分測試重點與方法
 
-# Actions
+## Services
 
-# Reducers
+## Actions
+- 執行 action 後，返回預期的 object (type + payload)
 
-# Epics
+## Reducers
+- 輸入 initial state 和 action 後，返回預期的 state
+- 連續輸入 state 和 action 後，與 snapshots 相符
 
-# Containers
+## Epics
 
-# Components
+## Containers
+- Container 與其 Component 都有被 render 出來
+  - 需用 `<Provider>` 包起來
+- 被 Mock 的 Component 有被 call 一次
+- 準備假資料，用 Provider 包起來，傳入 Context
+  - 自己 mock createStore
 
-# Others
+## Components
+- Snapshot 測試
+- Simulate 行為測試
+
+## Router
+- params/path 相符
+- property 相符
+- Component 相符
+
 ## Selectors
+- 計算結果與預期相符
+- 輸入相同的職，不會重新計算
+
 ## Utils
 ## Loaders
 
@@ -174,3 +193,5 @@
 - [Expect](https://facebook.github.io/jest/docs/expect.html)
 - [Troubleshooting](https://facebook.github.io/jest/docs/en/troubleshooting.html#content)
 - [Redux](http://redux.js.org/docs/recipes/WritingTests.html)
+- [使用 Jest 進行 Front-End Unit Test](https://speakerdeck.com/patw0929/shi-yong-jest-jin-xing-front-end-unit-test)
+- [使用jest+enzyme进行react项目测试 - 介绍篇](http://echizen.github.io/tech/2017/02-12-jest-enzyme-intro)
