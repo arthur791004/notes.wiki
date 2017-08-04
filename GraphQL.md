@@ -363,4 +363,5 @@ fragment userInfoRequiredByComponent3 on User {
 - [awesome-graphql](https://github.com/chentsulin/awesome-graphql)
 - [dataloader](https://github.com/facebook/dataloader)
 - [How to build a GraphQL server](https://dev-blog.apollodata.com/tutorial-building-a-graphql-server-cddaa023c035)
+- [實戰 GraphQL](http://yhsiang.logdown.com/posts/2015/09/11/graphql-in-action)
 - ...
