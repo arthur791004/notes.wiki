@@ -1,0 +1,26 @@
+- Bundle Identifier
+  - 必須是全 App Store 唯一的，不能重複，上架後也不能修改
+- Deployment Info
+  - iPhone：只支援 iPhone
+  - iPad：只支援 iPad
+  - Universal：iPhone、iPad 都支援
+- App Icon
+  -  [App 需要的 Icon 尺寸](https://developer.apple.com/library/content/qa/qa1686/_index.html)
+- Launch Screen
+- 設定 Release 版 Scheme
+  - `Product → Scheme → Edit Scheme`
+  - 把 `Build Configuration` 調成 `Release`，並把 `Debug executable` 的勾選取消：
+- 開發者帳號
+- 上傳應用程式
+  - ` iTunes Connect → Activity → All Builds`
+- 建構 Archive
+  - `Product → Archive`
+- 填寫上架資訊
+- 截圖
+- 價格
+- Build
+- Beta 測試: 可以用 TestFlight 來讓測試人員下載 Beta App
+- 提交
+
+# Reference
+- [iOS 上架](http://ithelp.ithome.com.tw/articles/10188931)
