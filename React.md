@@ -36,7 +36,7 @@
 1. 為什麼 React 不在 Object.assign() 前先檢查 getChildContext() 和 parentContext 的 reference 是不是有更新，再決定要不要創造新的 context 呢？
 > React 不能這麼做是因為 React 不能確保開發者沒有用 mutable 的方式更新 context。
 
-## Reconciliation
+## [Reconciliation](https://facebook.github.io/react/docs/reconciliation.html)
 
 # Tech Stack
 | Name  | Description |
