@@ -31,3 +31,26 @@
 ├── reducers/
 └── ...
 ```
+
+# Example
+```
+├── __mocks__/
+├── __tests__/
+├── assets/
+├── components/
+├── constants/
+├── services/
+├── translations/
+├── utils/
+├── .nginx.conf
+├── app.js
+├── epics.js
+├── global-styles.js
+├── i18n.js
+├── index.html
+├── jsconfig.json
+├── reducers.js
+├── rx.js         /*** import only need from RxJS ***/
+├── store.js
+└── ...
+```
