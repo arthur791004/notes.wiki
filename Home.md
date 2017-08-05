@@ -17,4 +17,6 @@
   - [CI/CD](https://github.com/arthur791004/notes/wiki/CI-CD)
   - [Deploy](https://github.com/arthur791004/notes/wiki/Deploy)
 - [File Structure](https://github.com/arthur791004/notes/wiki/File-Structure)
+- [Libraries](https://github.com/arthur791004/notes/wiki/Libraries)
+- [Shares](https://github.com/arthur791004/notes/wiki/Shares)
 - [Reference](https://github.com/arthur791004/notes/wiki/Reference)
