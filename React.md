@@ -58,3 +58,4 @@
 - [深入 React Reconciliation Bailout 機制](https://blog.wuct.me/react-internal-reconciliation-bailout-587695eb05a8)
 - [Context](https://facebook.github.io/react/docs/context.html)
 - [React Ecosystem](http://ithelp.ithome.com.tw/articles/10186444)
+- [Learn Once, Write Anywhere 平台的狂想](http://ithelp.ithome.com.tw/articles/10186594)
