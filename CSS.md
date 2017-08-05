@@ -7,6 +7,16 @@
 - 無決定性的解析方式：CSS 規則抵觸時的優先權判斷很容易造成 bug
 - 破壞隔離性：可以藉由 selector 直接調整內部元素的 style
 
+# Variety CSS
+- Pure
+- Inline Style
+- Sass
+- Less
+- Stylus
+- PostCSS
+- CSS Modules
+- Styled-components
+
 # Reference
 1. [CSS Evolution: From CSS, SASS, BEM, CSS Modules to Styled Components](https://m.alphasights.com/css-evolution-from-css-sass-bem-css-modules-to-styled-components-d4c1da3a659b?gi=effc4d766bad)
 2. [Methods to Organize CSS](https://css-tricks.com/methods-organize-css/?utm_source=dlvr.it&utm_medium=facebook)
