@@ -1,4 +1,4 @@
-# CSS 的七大問題 [3]
+# CSS 的七大問題 [CSS in JS]
 - 全域命名空間：例如 bootstrap 就有超過 600 個 class
 - 依賴關係：CSS 本身無法模組化，並宣告依賴關係
 - 不必要的程式碼：已經用不到的 CSS style 常常殘留在程式碼中
@@ -20,8 +20,14 @@
 # Common CSS Problems
 - [垂直置中的七種方式](http://www.oxxostudio.tw/articles/201502/css-vertical-align-7methods.html)
 
+# Flexbox
+- [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+- [FLEXBOX FROGGY](http://flexboxfroggy.com/)
+
 # Reference
-1. [CSS Evolution: From CSS, SASS, BEM, CSS Modules to Styled Components](https://m.alphasights.com/css-evolution-from-css-sass-bem-css-modules-to-styled-components-d4c1da3a659b?gi=effc4d766bad)
-2. [Methods to Organize CSS](https://css-tricks.com/methods-organize-css/?utm_source=dlvr.it&utm_medium=facebook)
-3. [CSS in JS](https://speakerdeck.com/vjeux/react-css-in-js)
-4. [styled-components](https://github.com/styled-components/styled-components)
+- [CSS Evolution: From CSS, SASS, BEM, CSS Modules to Styled Components](https://m.alphasights.com/css-evolution-from-css-sass-bem-css-modules-to-styled-components-d4c1da3a659b?gi=effc4d766bad)
+- [Methods to Organize CSS](https://css-tricks.com/methods-organize-css/?utm_source=dlvr.it&utm_medium=facebook)
+- [CSS in JS](https://speakerdeck.com/vjeux/react-css-in-js)
+- [styled-components](https://github.com/styled-components/styled-components)
+- [CSS-Tricks](https://css-tricks.com/)
+- [Can I Use](http://caniuse.com/#feat=flexbox)
