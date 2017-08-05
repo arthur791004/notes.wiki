@@ -1,1 +1,14 @@
-TODO
+# CSS 的七大問題 [3]
+- 全域命名空間：例如 bootstrap 就有超過 600 個 class
+- 依賴關係：CSS 本身無法模組化，並宣告依賴關係
+- 不必要的程式碼：已經用不到的 CSS style 常常殘留在程式碼中
+- class 最小化：把很長的 class 壓縮成比較短的 class 才能節省檔案大小
+- 共享常數：JavaScript 與 CSS 之間常會需要用到同一個常數
+- 無決定性的解析方式：CSS 規則抵觸時的優先權判斷很容易造成 bug
+- 破壞隔離性：可以藉由 selector 直接調整內部元素的 style
+
+# Reference
+1. [CSS Evolution: From CSS, SASS, BEM, CSS Modules to Styled Components](https://m.alphasights.com/css-evolution-from-css-sass-bem-css-modules-to-styled-components-d4c1da3a659b?gi=effc4d766bad)
+2. [Methods to Organize CSS](https://css-tricks.com/methods-organize-css/?utm_source=dlvr.it&utm_medium=facebook)
+3. [CSS in JS](https://speakerdeck.com/vjeux/react-css-in-js)
+4. [styled-components](https://github.com/styled-components/styled-components)
