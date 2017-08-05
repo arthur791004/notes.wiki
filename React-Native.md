@@ -38,6 +38,14 @@
     />
     ```
 
+## Navigation
+- Navigator、NavigatorIOS、NavigationExperimental 的差別？
+  - Navigator 是用 JavaScript 實作的 Navigation 方案，因此能輕鬆的跨平台也能簡單的客製化樣式。也是這其中最老牌而且簡單易用的一個。
+  - NavigatorIOS 是利用 iOS UIKit 的 UINavigationController 來實作的，所以有 Native 的感覺，不過因為只支援 iOS 所以價值不高。值得一提的是，wix 開發的 [react-native-navigation](https://github.com/wix/react-native-navigation) 實作了跨平台的 Native Navigation，或許也是個有趣的選擇。
+  - Navigator 跟 NavigatorIOS 都是 Stateful 的，NavigationExperimental 則是一個有別於它們的方式，是用 Reducer 來處理 Navigation State。
+- Scene 切換方式
+
+
 # Style
 ## StyleSheet.create
 
@@ -79,6 +87,15 @@ const styles = F8StyleSheet.create({
 };
 ```
 ## Native Modules
+
+# IDE
+- [Nuclide](https://nuclide.io/)
+  - Based on `Atom`
+  - Debug JS Remotely, Show Inspector
+- [Deco](https://www.decosoftware.com/)
+  - 可以直接在 Components 面板搜尋想要的 Component，也看得到簡單的介紹跟預覽圖
+  - 可以類似 Xcode 那樣把 UI 元件直接拉近程式碼中
+  - 在右邊的 Properties 區塊可以看到跟程式碼中對應的那些可以修改的屬性
 
 # TroubleShooting
 - [Why Not Automatically Size Everything? ](https://facebook.github.io/react-native/docs/images.html#why-not-automatically-size-everything)
