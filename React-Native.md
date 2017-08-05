@@ -119,6 +119,14 @@ $ react-native log-ios
 $ react-native log-android
 ```
 
+# Upgrade
+- `react-native upgrade`
+- 使用 git 來升級
+  ```
+  $ yarn global add react-native-git-upgrade
+  $ react-native-git-upgrade
+  ```
+
 # Cross Platform
 ## UI
 - iOS 上 Title 通常置中，而 Android 上置左
