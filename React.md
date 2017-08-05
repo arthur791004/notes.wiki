@@ -11,8 +11,9 @@
 - Router
 - Redux
 - CSS
-- Webpack
 - Testing
+- Babel
+- Webpack
 
 # Advance
 ## Component v.s PureComponent
