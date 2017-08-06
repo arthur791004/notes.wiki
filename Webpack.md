@@ -8,3 +8,4 @@
 - [High CPU usage](https://github.com/webpack/webpack/issues/1706#issuecomment-280060069)
   - adding `ignored: /node_modules/` to `watchOptions`
 - [preload-webpack-plugin](https://github.com/GoogleChrome/preload-webpack-plugin)
+- [React Universal Component 2.0 & babel-plugin-universal-import](https://medium.com/faceyspacey/announcing-react-universal-component-2-0-babel-plugin-universal-import-5702d59ec1f4)
