@@ -1,4 +1,4 @@
-# CSS 的七大問題 [CSS in JS]
+# CSS 的七大問題
 - 全域命名空間：例如 bootstrap 就有超過 600 個 class
 - 依賴關係：CSS 本身無法模組化，並宣告依賴關係
 - 不必要的程式碼：已經用不到的 CSS style 常常殘留在程式碼中
@@ -38,3 +38,4 @@
 - [善用 CSS 中的 table-layout 屬性加快 Table 的顯示速度](https://blog.miniasp.com/post/2009/04/20/Use-CSS-table-layout-property-to-speed-up-table-rendering.aspx)
 - [CSS Modules 用法教程](http://www.ruanyifeng.com/blog/2016/06/css_modules.html)
 - [20 essential CSS tricks every designer should know](https://medium.com/@WebdesignerDepot/20-essential-css-tricks-every-designer-should-know-bccf0ca81b1c)
+- [A Unified Styling Language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
