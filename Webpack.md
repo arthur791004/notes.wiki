@@ -113,8 +113,58 @@
 - [babel-loader](https://github.com/babel/babel-loader)
 
 # [Plugins](https://webpack.js.org/plugins/)
+- HotModuleReplacementPlugin
+- NoEmitOnErrorsPlugin
+- NamedModulesPlugin
+- DefinePlugin
+- UglifyJsPlugin
 
 # [Hot Module Replacement](https://webpack.js.org/guides/hot-module-replacement/)
+1. Enabling Hot Module Replacement (HMR)
+   - webpack-dev-server (options1)
+     - [method 1] add `--hot` to webpack-dev-server cli command
+     - [method 2] add `HotModuleReplacementPlugin` plugin and set `hot: true` in `devServer` of webpack.config.js
+   - webpack-dev-middleware (options2)
+     - webpack-hot-middleware
+2. Using HMR to replace the root component
+   ```diff
+   import React from 'react';
+   import ReactDOM from 'react-dom';
+   import App from './containers/App';
+
+   const render = () => {
+     ReactDOM.render(
+       <div>a UI</div>,
+       document.getElementById('app')
+     );
+   };
+ 
+   render();
+
+   +if (module.hot) {
+   +  module.hot.accept('./containers/App', () => {
+   +    render();
+   +  });
+   +}
+   ```
+3. Adding React Hot Loader to preserve component state
+   - install react-hot-loader
+   ```
+   $ yarn add react-hot-loader@next --dev
+   ```
+   - add to `.bablerc`
+   ```diff
+   {
+   +  "plugins": ["react-hot-loader/babel"]
+   }
+   ```
+   - add `react-hot-loader/patch` to the entry section of your `webpack.config.js`
+   ```diff
+   entry: [
+   +  'react-hot-loader/patch', // RHL patch
+     path.join(process.cwd(), 'app/app.js'),
+   ]
+   ```
 
 # [Code Splitting](https://webpack.js.org/guides/code-splitting/)
 
@@ -125,6 +175,7 @@
 # Reference
 - [Webpack](https://github.com/webpack/webpack)
 - [Hot reload all the things!](https://hackernoon.com/hot-reload-all-the-things-ec0fed8ab0)
+- [React Hot Loader](https://gaearon.github.io/react-hot-loader/getstarted/)
 - [猴子也能看懂的-React-教學-3](https://j6qup3.github.io/2016/08/15/%E7%8C%B4%E5%AD%90%E4%B9%9F%E8%83%BD%E7%9C%8B%E6%87%82%E7%9A%84-React-%E6%95%99%E5%AD%B8-3/)
 - [Advanced WebPack Part 1 - The CommonsChunk Plugin](http://jonathancreamer.com/advanced-webpack-part-1-the-commonschunk-plugin/)
 - [Advanced WebPack Part 2 - Code Splitting](http://jonathancreamer.com/advanced-webpack-part-2-code-splitting/)
