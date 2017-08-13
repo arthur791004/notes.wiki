@@ -29,7 +29,7 @@
 - 如何降低 Redner Priority
   - css
     ```
-    // media
+    // 一般： media="print"
     <link media="print" href="print.css" rel="stylesheet">
     // IE 相關： media="(-ms-high-contrast: active), (-ms-high-contrast: none)"
     <link
