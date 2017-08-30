@@ -39,3 +39,4 @@
 - [CSS Modules 用法教程](http://www.ruanyifeng.com/blog/2016/06/css_modules.html)
 - [20 essential CSS tricks every designer should know](https://medium.com/@WebdesignerDepot/20-essential-css-tricks-every-designer-should-know-bccf0ca81b1c)
 - [A Unified Styling Language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
+- [Padding Bottom Overflow Not Working](https://stackoverflow.com/questions/20624938/padding-bottom-is-ignored-in-firefox-and-ie-on-overflowing-elements-with-no-cont)
