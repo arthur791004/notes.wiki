@@ -561,3 +561,5 @@
 - https://blog.golang.org/gos-declaration-syntax
 - https://dave.cheney.net/2014/06/07/five-things-that-make-go-fast
 - https://tachingchen.com/tw/blog/From-NodeJs-Scala-to-Go/
+- https://wizardforcel.gitbooks.io/gopl-zh/ch8/ch8-01.html
+- https://hsinyu.gitbooks.io/golang_note/content/goroutine.html
