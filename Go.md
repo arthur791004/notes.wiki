@@ -556,6 +556,63 @@
     }
     ```
 
+# defer panic recover
+
+# 深入理解 interface
+
+# 深入理解 goroutine 和 channel
+- Concurrency v.s Parallelism
+  - Concurrency: 併發處理，看起來像一起做，但其實是不斷的切換，實際上還是只有一個 process 在跑
+    - 將 process 切割成多個可執行單位(coroutine)
+    - 如果有多個 process 時則在 coroutine 中交互執行
+    - 這樣不會因為某一個 process 執行太久造成其他 process 無法處理, 會讓你有多工的感覺.
+    - 但這並不會增加執行效率. 總執行時間是一樣的
+  - Parallelism: 平行處理，實際上會有 N 個 process 在跑
+- What is goroutine ?
+  - 每一個併發的執行單元叫作一個 goroutine
+- Why efficiency ?
+  - 在創造 goroutine 的資源消耗是很小的, 因為 goroutine 只是一個 function 的入口. 只要很小的 stack 去記錄即可.
+  - thread 上的管理, 當某個 goroutine 被 block 住, 處理此 goroutine 的 thread 就耗在這上, 此時 run-time 會將其他的 goroutine 轉給此 thread 去執行, 這樣 thread 就不會因為執行某些被 block 的任務則消耗在那邊. 有效的使用 thread.
+  - thread 最多不會超過 $GOMAXPROCS(使用者設定的), 可以確保 thread 不會失控的增加.
+- Communitaction between gorouting
+  - Don't communicate by sharing memory; share memory by communicating.
+  - goroutine 彼此的溝通方式是使用 channel (share memory by communicating)
+  - channels
+    - 需要一個 sender 和一個 receiver, ***當 sender 和 receiver 都 ready 時候***, 訊息才會成功的傳遞
+    ```go
+    /*
+     * example 1
+     * 但是 code 無法跑, compiler 會顯示 dead lock.
+     * 因為執行到 s <- "hello" 這步的時候, sender 就會進入 ready 狀態.
+     * 然後就停住了, 也就是他不會執行到 val := <- s .
+     */
+    func main(){
+      s := mack(chan string) //宣告一個 channel 變數
+      s <- "hello"           //寫入 channel (sender)
+      val <- s               //讀取 channel (receiver)
+      fmt.Println(val)
+    }
+
+    /*
+     * example 2
+     * 建立一個 goroutine 去跑 s <- "hello"
+     * 1. 建立一個 goroutine  // 此時 s <- "hello" 還沒執行
+     * 2. 執行 val := <- s   // s 空的, receiver ready (停住)
+     * 3. 執行 s <- "hello"  // sender 將訊息寫入 s, sender ready
+     * 4. val := <- s       // 成功讀取 s, (因為 receiver, sender 都 ready)
+     * 5. fmt.Println(val)
+     */
+    func main(){
+      s := make(chan string) //宣告一個 channel 變數
+      go func(){
+        s <- "hello"           //寫入 channel (sender)
+      }()
+
+      val := <- s               //讀取 channel (receiver)
+      fmt.Println(val)
+    }
+    ```
+
 # Reference
 - https://golang.org/
 - https://blog.golang.org/gos-declaration-syntax
