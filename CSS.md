@@ -40,3 +40,19 @@
 - [20 essential CSS tricks every designer should know](https://medium.com/@WebdesignerDepot/20-essential-css-tricks-every-designer-should-know-bccf0ca81b1c)
 - [A Unified Styling Language](https://medium.com/seek-blog/a-unified-styling-language-d0c208de2660)
 - [Padding Bottom Overflow Not Working](https://stackoverflow.com/questions/20624938/padding-bottom-is-ignored-in-firefox-and-ie-on-overflowing-elements-with-no-cont)
+- [详解CSS float属性](http://luopq.com/2015/11/08/CSS-float/)
+
+# Note
+- box-model
+  - box-sizing
+- float, clear, clearfix
+  - float: 讓元素向左或向右浮動
+  - clear: 清除 float 效果，但本身無意義又會佔空間
+  - clearfix
+    - 同 clear，但本身不會佔空間 (透過 before, after 實作)
+    - 解決 float 會造成父元素塌陷的問題
+- position
+  - static
+  - relative
+  - absolute
+  - fixed
