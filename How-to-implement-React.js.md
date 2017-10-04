@@ -6,28 +6,29 @@
 - represent the html document to a tree of objects
 
 ## Browser APIs
-```
-createElement
+```js
+// document
+document.createElement
 
-innerHTML
-appendChild
+// element
+element.innerHTML
+element.addEventListener
+element.setAttribute
 
-// set attribute
-addEventListener
-setAttribute
-
-// re-render
-hasChildNodes
-removeChild
-lastChild
+// node
+node.appendChild
+node.hasChildNodes
+node.removeChild
+node.lastChild
 ```
 
 ## React
+```js
 const React = {
   /**
-   * @params {Function | Class | ElementName} elem
-   * @params {Object} props
-   * @params {Array<ElementObject | string>} children
+   * @param {Function | Class | ElementName} elem
+   * @param {Object} props
+   * @param {Array<ElementObject | string>} children
    *
    * @return $elem 
    */
@@ -41,7 +42,7 @@ const React = {
 ```
 
 ## React.Component
-```
+```js
 class Component {
   constructor(props) {
     this.props = props;
@@ -59,7 +60,7 @@ class Component {
 ```
 
 ## ReactDOM
-```
+```js
 const ReactDOM = {
   render: ($elem, $rootElem) => {
     $rootElem.appendChild($elem);
