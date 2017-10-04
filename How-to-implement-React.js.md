@@ -89,7 +89,7 @@ const ReactDOM = {
 
 ## Notes
 - presentation
-```
+```js
 /**
  * $elem: elementObject
  * elem: elementName
