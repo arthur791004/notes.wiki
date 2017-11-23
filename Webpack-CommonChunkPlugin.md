@@ -24,7 +24,7 @@ plugins: [
 	* Every chunk gets a numerical chunk id
 ```js
 plugins: [ 
-	// new webpack.NamedChunksPlugin(),
+  // new webpack.NamedChunksPlugin(),
   new webpack.NamedModulesPlugin(), 
   // new webpack.HashedModuleIdsPlugin(),
 ] 
